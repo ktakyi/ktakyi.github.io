@@ -3,21 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta
-    name="description"
-    content="Kwaku Takyi's portfolio featuring cybersecurity, Linux, networking, automation, systems, and software projects."
-  />
+  <meta name="description" content="Kwaku Takyi's portfolio featuring cybersecurity, Linux, networking, automation, systems, and software projects." />
   <meta name="theme-color" content="#070b14" />
 
   <title>Kwaku Takyi | Systems & Cybersecurity Portfolio</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
-    rel="stylesheet"
-  />
-
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 
@@ -27,6 +20,7 @@
   <canvas class="network-canvas" id="network-canvas" aria-hidden="true"></canvas>
   <div class="cursor-glow" id="cursor-glow" aria-hidden="true"></div>
 
+  <!-- NAVIGATION -->
   <header class="site-header">
     <nav class="navbar container" aria-label="Primary navigation">
       <a class="brand" href="#home" aria-label="Kwaku Takyi home">
@@ -34,14 +28,9 @@
         <span class="brand-text">Kwaku Takyi</span>
       </a>
 
-      <button
-        class="menu-button"
-        id="menu-button"
-        type="button"
+      <button class="menu-button" id="menu-button" type="button"
         aria-label="Open navigation menu"
-        aria-controls="nav-links"
-        aria-expanded="false"
-      >
+        aria-controls="nav-links" aria-expanded="false">
         <span></span>
         <span></span>
         <span></span>
@@ -52,13 +41,11 @@
         <a href="#skills" data-section-link>Skills</a>
         <a href="#projects" data-section-link>Projects</a>
         <a href="#experience" data-section-link>Journey</a>
+        <a href="#certifications" data-section-link>Credentials</a>
         <a href="#contact" data-section-link>Contact</a>
-        <a
-          class="nav-resume-link"
-          href="Kwaku_Takyi_Resume.pdf"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
+        <a class="nav-resume-link"
+          href="Kwaku_Takyi_Resume_S.pdf"
+          target="_blank" rel="noopener noreferrer">
           Résumé
         </a>
       </div>
@@ -66,6 +53,8 @@
   </header>
 
   <main>
+
+    <!-- HERO SECTION -->
     <section class="hero" id="home">
       <div class="hero-grid" aria-hidden="true"></div>
       <div class="cyber-circuit-layer" aria-hidden="true"></div>
@@ -76,10 +65,12 @@
         <div class="hero-copy reveal">
           <div class="status-pill">
             <span class="status-dot"></span>
-            Open to cybersecurity, systems, networking, and infrastructure opportunities
+            Open to cybersecurity, IT, technology risk, and 2027 graduate opportunities
           </div>
 
-          <p class="eyebrow">Systems &amp; Cybersecurity Student</p>
+          <p class="eyebrow">
+            CompTIA Security+ Certified | Systems &amp; Cybersecurity
+          </p>
 
           <h1>
             Building secure systems with
@@ -87,55 +78,46 @@
           </h1>
 
           <p class="hero-description">
-            Information Technology student specializing in Systems &amp; Cybersecurity,
-            with a passion for cybersecurity, Linux systems, networking,
-            automation, and building secure, reliable IT solutions through
-            hands-on projects.
+            CompTIA Security+ certified Information Technology senior
+            at Georgia Gwinnett College, specializing in Systems &amp;
+            Cybersecurity. Hands-on experience through projects and labs
+            in security monitoring, threat detection, network troubleshooting,
+            secure infrastructure design, and Python automation.
           </p>
 
           <div class="hero-actions recruiter-actions">
             <a class="button button-primary" href="#projects">
-              View projects
-              <span aria-hidden="true">↗</span>
+              View projects <span aria-hidden="true">↗</span>
             </a>
 
-            <a
-              class="button button-secondary"
-              href="Kwaku_Takyi_Resume.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
+            <a class="button button-secondary"
+              href="Kwaku_Takyi_Resume_S.pdf"
+              target="_blank" rel="noopener noreferrer">
               Download résumé
             </a>
 
-            <a
-              class="button button-ghost"
+            <a class="button button-ghost"
               href="https://github.com/ktakyi"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
+              target="_blank" rel="noopener noreferrer">
               GitHub
             </a>
 
-            <a
-              class="button button-ghost"
+            <a class="button button-ghost"
               href="https://www.linkedin.com/in/ktakyi"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
+              target="_blank" rel="noopener noreferrer">
               LinkedIn
             </a>
           </div>
 
           <div class="hero-metrics">
             <article>
-              <strong>May 2027</strong>
+              <strong>Summer 2027</strong>
               <span>Expected graduation</span>
             </article>
 
             <article>
-              <strong>Python + Java</strong>
-              <span>Programming foundation</span>
+              <strong>Security+</strong>
+              <span>CompTIA certified · Nov 2026</span>
             </article>
 
             <article>
@@ -146,7 +128,10 @@
         </div>
 
         <aside class="hero-panel reveal delay-1" aria-label="Portfolio focus">
-          <div class="hud-corners" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+          <div class="hud-corners" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+          </div>
+
           <div class="panel-topline">
             <span>PORTFOLIO / TECHNICAL PROFILE</span>
             <span class="live-indicator">LIVE</span>
@@ -181,11 +166,17 @@
             </div>
           </div>
 
-          <div class="telemetry-bars" aria-hidden="true"><span style="--level:78%"></span><span style="--level:62%"></span><span style="--level:88%"></span><span style="--level:71%"></span><span style="--level:93%"></span></div>
+          <div class="telemetry-bars" aria-hidden="true">
+            <span style="--level:78%"></span>
+            <span style="--level:62%"></span>
+            <span style="--level:88%"></span>
+            <span style="--level:71%"></span>
+            <span style="--level:93%"></span>
+          </div>
 
-          <div class="soc-feed" aria-label="Security operations activity">
+          <div class="soc-feed" aria-label="Illustrative security operations activity">
             <div class="soc-feed-header">
-              <span>LIVE EVENT STREAM</span>
+              <span>ILLUSTRATIVE LAB EVENT STREAM</span>
               <span id="soc-clock">--:--:--</span>
             </div>
 
@@ -215,20 +206,24 @@
       </div>
     </section>
 
+    <!-- TECHNICAL OVERVIEW -->
     <section class="system-strip" aria-label="Portfolio technical overview">
       <div class="container system-strip-grid">
         <article>
           <span class="system-label">STATUS</span>
           <strong><span class="pulse-dot"></span> Portfolio online</strong>
         </article>
+
         <article>
           <span class="system-label">PRIMARY FOCUS</span>
           <strong>Cybersecurity + Systems</strong>
         </article>
+
         <article>
           <span class="system-label">CURRENT STACK</span>
           <strong>Python · Linux · Java · SQL</strong>
         </article>
+
         <article>
           <span class="system-label">LOCATION</span>
           <strong>Atlanta Metro</strong>
@@ -238,6 +233,7 @@
 
     <div class="section-divider" aria-hidden="true"><span>01</span></div>
 
+    <!-- ABOUT -->
     <section class="section" id="about">
       <div class="container">
         <div class="section-heading reveal">
@@ -248,18 +244,19 @@
         <div class="about-layout">
           <div class="about-copy reveal">
             <p>
-              I am pursuing a B.S. in Information Technology with a concentration
-              in Systems and Cybersecurity at Georgia Gwinnett College. I enjoy
+              I am CompTIA Security+ certified and pursuing a B.S. in
+              Information Technology with a concentration in Systems
+              and Cybersecurity at Georgia Gwinnett College. I enjoy
               turning technical concepts into practical projects involving
               security monitoring, Linux administration, network analysis,
               automation, databases, and object-oriented programming.
             </p>
 
             <p>
-              My goal is to build a career in cybersecurity or a closely related
-              technical field where I can combine security awareness, technical
-              troubleshooting, automation, and reliable systems thinking to solve
-              meaningful problems.
+              My goal is to pursue permanent full-time opportunities
+              after graduation in cybersecurity, security operations,
+              IT infrastructure, cloud, or technology risk. I am also
+              open to internships compatible with my remaining coursework.
             </p>
           </div>
 
@@ -282,7 +279,10 @@
             <article>
               <span class="card-number">03</span>
               <h3>Career interests</h3>
-              <p>Cybersecurity, security operations, networking, systems, and cloud technologies</p>
+              <p>
+                Cybersecurity, security operations, networking,
+                systems, and cloud technologies.
+              </p>
             </article>
           </div>
         </div>
@@ -291,6 +291,7 @@
 
     <div class="section-divider" aria-hidden="true"><span>02</span></div>
 
+    <!-- TECHNICAL SKILLS -->
     <section class="section section-dark" id="skills">
       <div class="container">
         <div class="section-heading reveal">
@@ -303,9 +304,11 @@
             <div class="skill-icon">01</div>
             <h3>Cybersecurity</h3>
             <p>
-              Intrusion detection, security monitoring, log analysis, access
-              control, vulnerability awareness, honeypot concepts, and incident review.
+              Intrusion detection, security monitoring, log analysis,
+              access control, alert triage, incident response
+              fundamentals, risk assessment, and defense-in-depth.
             </p>
+
             <div class="chip-list">
               <span>OpenCanary</span>
               <span>Wazuh</span>
@@ -318,9 +321,12 @@
             <div class="skill-icon">02</div>
             <h3>Networking</h3>
             <p>
-              TCP/IP, DNS, DHCP, LAN/WAN concepts, IP addressing, network topology,
-              hardware, connectivity testing, and troubleshooting.
+              TCP/IP, DNS, DHCP, LAN/WAN concepts, IP addressing,
+              network topology, subnetting, network segmentation,
+              Cisco Packet Tracer, connectivity testing,
+              and troubleshooting.
             </p>
+
             <div class="chip-list">
               <span>TCP/IP</span>
               <span>DNS</span>
@@ -333,9 +339,11 @@
             <div class="skill-icon">03</div>
             <h3>Programming</h3>
             <p>
-              Python automation, Java object-oriented programming, SQL querying,
-              JSON processing, REST API integration, and basic web development.
+              Python automation, Java object-oriented programming,
+              SQL querying, JSON processing, REST API integration,
+              JavaScript, PHP, and MySQL web development.
             </p>
+
             <div class="chip-list">
               <span>Python</span>
               <span>Java</span>
@@ -348,9 +356,11 @@
             <div class="skill-icon">04</div>
             <h3>Systems &amp; Tools</h3>
             <p>
-              Kali Linux, Windows, Git, GitHub, IntelliJ IDEA, MySQL Workbench,
-              Ollama, Microsoft Office, and hardware troubleshooting.
+              Kali Linux, Windows, Git, GitHub, IntelliJ IDEA,
+              MySQL Workbench, Ollama, Microsoft Office,
+              and hardware troubleshooting.
             </p>
+
             <div class="chip-list">
               <span>Linux</span>
               <span>GitHub</span>
@@ -364,6 +374,7 @@
 
     <div class="section-divider" aria-hidden="true"><span>03</span></div>
 
+    <!-- PROJECT SHOWCASE -->
     <section class="section" id="projects">
       <div class="container">
         <div class="section-heading section-heading-row reveal">
@@ -372,26 +383,16 @@
             <h2>Projects that show how I think and build.</h2>
           </div>
 
-          <a
-            class="text-link"
+          <a class="text-link"
             href="https://github.com/ktakyi?tab=repositories"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+            target="_blank" rel="noopener noreferrer">
             View all repositories
           </a>
         </div>
 
+        <!-- PROJECT 01: AI INTRUSION DETECTION -->
         <div class="featured-project-card reveal">
           <div class="project-visual project-visual-ai">
-            <!--
-              To use your own Kali Linux screenshots:
-              1. Create an assets folder in this repository.
-              2. Upload images such as ai-analysis.png and opencanary-running.png.
-              3. Replace the terminal window below with:
-                 <img class="project-screenshot" src="assets/ai-analysis.png"
-                      alt="AI-generated intrusion analysis in Kali Linux">
-            -->
             <div class="terminal-window">
               <div class="terminal-bar">
                 <span></span>
@@ -416,9 +417,10 @@
 
             <p>
               An AI-assisted security monitoring system built in Kali Linux.
-              OpenCanary detects suspicious login and network activity, Python
-              monitors and parses JSON logs in real time, and a local Ollama model
-              generates readable incident assessments and recommended actions.
+              OpenCanary detects suspicious login and network activity,
+              Python monitors and parses JSON logs in real time,
+              and a local Ollama model generates readable incident
+              assessments and recommended actions.
             </p>
 
             <div class="chip-list">
@@ -431,74 +433,217 @@
             </div>
 
             <div class="project-actions">
-              <!-- Replace this URL if your repository name is different -->
-              <a
-                class="button button-primary"
+              <a class="button button-primary"
                 href="https://github.com/ktakyi/ai-intrusion-detection"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
+                target="_blank" rel="noopener noreferrer">
                 View repository
               </a>
             </div>
           </div>
         </div>
 
-        <div class="project-grid">
-          <article class="project-card reveal reveal-left">
-            <div class="project-card-top">
-              <span class="project-index">02</span>
-              <span class="project-status">Java / OOP</span>
-            </div>
+        <!-- PROJECT 02: CYBERGUARD -->
+        <article class="featured-project-card reveal">
+          <div class="project-visual" style="padding:16px;align-self:center">
+            <a href="assets/cyberguard.webp"
+              target="_blank" rel="noopener noreferrer">
 
-            <h3>Java Pizza Ordering System</h3>
+              <img src="assets/cyberguard.webp"
+                alt="CyberGuard homepage: Check before you click"
+                style="width:100%;height:auto;display:block;border-radius:12px"
+                loading="lazy" />
+            </a>
+          </div>
+
+          <div class="project-content">
+            <p class="project-label">02 / Team cybersecurity project</p>
+
+            <h3>
+              CyberGuard — Phishing Detection &amp; Awareness Platform
+            </h3>
 
             <p>
-              A Java project demonstrating inheritance, encapsulation, constructor
-              overloading, method overriding, and reusable parent-child class design.
+              Collaborated in a four-person team to build a phishing
+              awareness platform with explainable, weighted rule-based
+              risk scoring, URL and message analysis, batch URL checks
+              and administrative reporting. Contributed to frontend
+              development and administrator authentication.
+            </p>
+
+            <p>
+              <strong>4.1/5</strong> user satisfaction (10 respondents)
+              · <strong>20 URLs</strong> per batch.
             </p>
 
             <div class="chip-list">
-              <span>Java</span>
-              <span>OOP</span>
-              <span>Inheritance</span>
-              <span>IntelliJ IDEA</span>
+              <span>Phishing Detection</span>
+              <span>PHP</span>
+              <span>JavaScript</span>
+              <span>MySQL</span>
+              <span>Authentication</span>
             </div>
 
-            <!-- Replace this URL if your repository name is different -->
-            <a
-              class="project-link"
-              href="https://github.com/ktakyi/java-pizza-builder"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              View repository <span>↗</span>
+            <div class="project-actions">
+              <a class="button button-primary"
+                href="https://phishingscamproject2.42web.io/index.html"
+                target="_blank" rel="noopener noreferrer">
+                Launch live demo ↗
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 03: TAKYI-SEC SOLUTIONS -->
+        <article class="featured-project-card reveal" style="margin-top:24px">
+          <div class="project-visual" style="padding:16px;align-self:center">
+            <a href="assets/takyi-topology.webp"
+              target="_blank" rel="noopener noreferrer">
+
+              <img src="assets/takyi-topology.webp"
+                alt="Takyi-Sec Packet Tracer topology with main LAN, DMZ and remote site"
+                style="width:100%;height:auto;display:block;border-radius:12px"
+                loading="lazy" />
+            </a>
+          </div>
+
+          <div class="project-content">
+            <p class="project-label">
+              03 / Individual academic security architecture project
+            </p>
+
+            <h3>
+              Takyi-Sec Solutions — Enterprise Network Security Architecture
+            </h3>
+
+            <p>
+              Designed a defense-in-depth architecture for fictional
+              client Atlanta DNA Research using Cisco Packet Tracer 8.2.2.
+            </p>
+
+            <p>
+              <strong>2 sites · 3 security zones · 5 subnets</strong>
+            </p>
+
+            <p>
+              <strong>Verified in lab:</strong>
+              IP addressing, DHCP leasing and local connectivity.
+            </p>
+
+            <p>
+              <strong>Proposed controls:</strong>
+              Firewall policies, NAT, IPsec VPN, Active Directory,
+              SIEM and backup/recovery.
+            </p>
+
+            <div class="chip-list">
+              <span>Packet Tracer</span>
+              <span>NIST</span>
+              <span>CIS Controls v8</span>
+              <span>Network Segmentation</span>
+            </div>
+
+            <div class="project-actions">
+              <a class="button button-primary"
+                href="assets/takyi-topology.webp"
+                target="_blank" rel="noopener noreferrer">
+                View network architecture ↗
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- TAKYI-SEC PRESENTATION GALLERY -->
+        <div class="project-grid" style="margin:24px 0">
+
+          <!-- VPN ARCHITECTURE -->
+          <article class="project-card reveal">
+            <a href="assets/takyi-vpn.webp"
+              target="_blank" rel="noopener noreferrer">
+
+              <img src="assets/takyi-vpn.webp"
+                alt="IPsec site-to-site VPN presentation slide"
+                loading="lazy"
+                style="width:100%;height:auto;display:block;border-radius:8px" />
+            </a>
+
+            <h3>IPsec site-to-site VPN</h3>
+            <p>Proposed encrypted WAN connectivity.</p>
+
+            <a class="project-link"
+              href="assets/takyi-vpn.webp"
+              target="_blank" rel="noopener noreferrer">
+              Enlarge slide ↗
             </a>
           </article>
 
-          <article class="project-card reveal delay-1 reveal-right">
-            <div class="project-card-top">
-              <span class="project-index">03</span>
-              <span class="project-status muted">Documentation in progress</span>
-            </div>
+          <!-- FIREWALL AND DMZ -->
+          <article class="project-card reveal">
+            <a href="assets/takyi-firewall.webp"
+              target="_blank" rel="noopener noreferrer">
 
-            <h3>Home Network Lab</h3>
+              <img src="assets/takyi-firewall.webp"
+                alt="Firewall and DMZ presentation slide"
+                loading="lazy"
+                style="width:100%;height:auto;display:block;border-radius:8px" />
+            </a>
 
-            <p>
-              A practical networking project focused on IP addressing, device
-              connectivity, network hardware, common services, and troubleshooting.
-            </p>
+            <h3>Firewall and DMZ</h3>
+            <p>Proposed perimeter security policies.</p>
 
-            <div class="chip-list">
-              <span>TCP/IP</span>
-              <span>DNS</span>
-              <span>DHCP</span>
-              <span>Infrastructure</span>
-            </div>
-
-            <span class="project-link disabled">Repository coming soon</span>
+            <a class="project-link"
+              href="assets/takyi-firewall.webp"
+              target="_blank" rel="noopener noreferrer">
+              Enlarge slide ↗
+            </a>
           </article>
 
+          <!-- IDENTITY AND ACCESS MANAGEMENT -->
+          <article class="project-card reveal">
+            <a href="assets/takyi-identity.webp"
+              target="_blank" rel="noopener noreferrer">
+
+              <img src="assets/takyi-identity.webp"
+                alt="Windows Server and Active Directory presentation slide"
+                loading="lazy"
+                style="width:100%;height:auto;display:block;border-radius:8px" />
+            </a>
+
+            <h3>Windows Server and Active Directory</h3>
+            <p>Proposed identity and access controls.</p>
+
+            <a class="project-link"
+              href="assets/takyi-identity.webp"
+              target="_blank" rel="noopener noreferrer">
+              Enlarge slide ↗
+            </a>
+          </article>
+
+          <!-- BACKUP AND RECOVERY -->
+          <article class="project-card reveal">
+            <a href="assets/takyi-recovery.webp"
+              target="_blank" rel="noopener noreferrer">
+
+              <img src="assets/takyi-recovery.webp"
+                alt="Backup and recovery presentation slide"
+                loading="lazy"
+                style="width:100%;height:auto;display:block;border-radius:8px" />
+            </a>
+
+            <h3>Backup and recovery</h3>
+            <p>Proposed resilience and security assurance.</p>
+
+            <a class="project-link"
+              href="assets/takyi-recovery.webp"
+              target="_blank" rel="noopener noreferrer">
+              Enlarge slide ↗
+            </a>
+          </article>
+        </div>
+
+        <!-- ADDITIONAL TECHNICAL PROJECTS -->
+        <div class="project-grid">
+
+          <!-- PROJECT 04: WAZUH -->
           <article class="project-card reveal reveal-left">
             <div class="project-card-top">
               <span class="project-index">04</span>
@@ -508,8 +653,9 @@
             <h3>Wazuh Threat Detection Lab</h3>
 
             <p>
-              A security monitoring environment configured to collect and analyze
-              endpoint activity, review alerts, and strengthen threat visibility.
+              A security monitoring environment configured to collect
+              and analyze endpoint activity, review alerts,
+              and strengthen threat visibility.
             </p>
 
             <div class="chip-list">
@@ -519,9 +665,12 @@
               <span>Threat Detection</span>
             </div>
 
-            <span class="project-link disabled">Repository coming soon</span>
+            <span class="project-link disabled">
+              Repository coming soon
+            </span>
           </article>
 
+          <!-- PROJECT 05: WIRESHARK -->
           <article class="project-card reveal delay-1 reveal-right">
             <div class="project-card-top">
               <span class="project-index">05</span>
@@ -531,8 +680,9 @@
             <h3>Wireshark Traffic Investigation</h3>
 
             <p>
-              A network analysis exercise using DNS and ICMP traffic to identify
-              communication patterns, troubleshoot connectivity, and review security implications.
+              A network analysis exercise using DNS and ICMP traffic
+              to identify communication patterns, troubleshoot
+              connectivity, and review security implications.
             </p>
 
             <div class="chip-list">
@@ -542,30 +692,76 @@
               <span>Packet Analysis</span>
             </div>
 
-            <span class="project-link disabled">Repository coming soon</span>
+            <span class="project-link disabled">
+              Repository coming soon
+            </span>
           </article>
+
+          <!-- PROJECT 06: DATABASE MANAGEMENT -->
+          <article class="project-card reveal reveal-left">
+            <div class="project-card-top">
+              <span class="project-index">06</span>
+              <span class="project-status">Database project</span>
+            </div>
+
+            <h3>Database Management System Web Interface</h3>
+
+            <p>
+              Designed a relational schema and built a PHP/MySQL
+              web interface supporting CRUD operations through
+              SQL integration.
+            </p>
+
+            <div class="chip-list">
+              <span>PHP</span>
+              <span>MySQL</span>
+              <span>SQL</span>
+              <span>CRUD</span>
+            </div>
+
+            <span class="project-link disabled">
+              Portfolio documentation pending
+            </span>
+          </article>
+
         </div>
       </div>
     </section>
 
     <div class="section-divider" aria-hidden="true"><span>04</span></div>
 
+    <!-- PROFESSIONAL JOURNEY -->
     <section class="section section-dark" id="experience">
       <div class="container">
         <div class="section-heading reveal">
           <p class="eyebrow">Journey</p>
-          <h2>A technical journey shaped by curiosity, reliability, and continuous learning.</h2>
+          <h2>
+            A technical journey shaped by curiosity,
+            reliability, and continuous learning.
+          </h2>
         </div>
 
         <div class="timeline">
+
           <article class="timeline-item reveal">
             <div class="timeline-year">2027</div>
             <div class="timeline-content">
               <span class="timeline-tag">Education</span>
               <h3>Expected graduation from Georgia Gwinnett College</h3>
               <p>
-                B.S. in Information Technology with a concentration in Systems
-                and Cybersecurity.
+                B.S. in Information Technology with a concentration
+                in Systems and Cybersecurity.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal delay-1">
+            <div class="timeline-year">2026</div>
+            <div class="timeline-content">
+              <span class="timeline-tag">Certification</span>
+              <h3>Earned CompTIA Security+</h3>
+              <p>
+                Passed the SY0-701 exam on November 30, 2026.
               </p>
             </div>
           </article>
@@ -576,8 +772,9 @@
               <span class="timeline-tag">Project milestone</span>
               <h3>Built AI-assisted intrusion monitoring project</h3>
               <p>
-                Combined Kali Linux, OpenCanary, Python automation, geolocation
-                enrichment, and local AI analysis in an authorized lab environment.
+                Combined Kali Linux, OpenCanary, Python automation,
+                geolocation enrichment, and local AI analysis
+                in an authorized lab environment.
               </p>
             </div>
           </article>
@@ -588,8 +785,9 @@
               <span class="timeline-tag">Operations</span>
               <h3>Delivery Associate — Blue Cardinal Logistics</h3>
               <p>
-                Strengthened time management, troubleshooting, communication, and
-                operational reliability in a fast-paced environment.
+                Strengthened time management, troubleshooting,
+                communication, and operational reliability
+                in a fast-paced environment.
               </p>
             </div>
           </article>
@@ -600,17 +798,20 @@
               <span class="timeline-tag">Operations</span>
               <h3>Fulfillment Associate — Amazon</h3>
               <p>
-                Developed consistency, adaptability, and problem-solving while
-                working in a high-volume operational setting.
+                Developed consistency, adaptability, and
+                problem-solving while working in a high-volume
+                operational setting.
               </p>
             </div>
           </article>
+
         </div>
       </div>
     </section>
 
     <div class="section-divider" aria-hidden="true"><span>05</span></div>
 
+    <!-- GITHUB ACTIVITY -->
     <section class="section github-section" id="github">
       <div class="container">
         <div class="section-heading section-heading-row reveal">
@@ -618,12 +819,10 @@
             <p class="eyebrow">GitHub activity</p>
             <h2>Live snapshot of my public work.</h2>
           </div>
-          <a
-            class="text-link"
+
+          <a class="text-link"
             href="https://github.com/ktakyi"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+            target="_blank" rel="noopener noreferrer">
             Open GitHub profile
           </a>
         </div>
@@ -633,14 +832,17 @@
             <span>Public repositories</span>
             <strong id="repo-count">—</strong>
           </article>
+
           <article class="github-stat reveal delay-1">
             <span>Followers</span>
             <strong id="follower-count">—</strong>
           </article>
+
           <article class="github-stat reveal">
             <span>Account</span>
             <strong>@ktakyi</strong>
           </article>
+
           <article class="github-stat reveal delay-1">
             <span>Profile focus</span>
             <strong>Security + Systems</strong>
@@ -655,6 +857,7 @@
 
     <div class="section-divider" aria-hidden="true"><span>06</span></div>
 
+    <!-- CERTIFICATIONS -->
     <section class="section" id="certifications">
       <div class="container">
         <div class="section-heading reveal">
@@ -663,6 +866,17 @@
         </div>
 
         <div class="certification-grid">
+
+          <article class="certification-card reveal">
+            <span>CompTIA · Earned November 30, 2026</span>
+            <h3>Security+ (SY0-701)</h3>
+          </article>
+
+          <article class="certification-card reveal delay-1">
+            <span>TestOut</span>
+            <h3>Network Pro</h3>
+          </article>
+
           <article class="certification-card reveal">
             <span>Certiport</span>
             <h3>IT Specialist — Network Security</h3>
@@ -682,47 +896,46 @@
             <span>Microsoft / Certiport</span>
             <h3>Microsoft Office Specialist — Word</h3>
           </article>
+
         </div>
       </div>
     </section>
 
+    <!-- CONTACT -->
     <section class="section contact-section" id="contact">
       <div class="container contact-card reveal">
         <div>
-          <p class="eyebrow">Let’s connect</p>
-          <h2>Interested in cybersecurity, systems, networking, and technical operations opportunities.</h2>
+          <p class="eyebrow">Let's connect</p>
+
+          <h2>
+            Interested in cybersecurity, systems, networking,
+            and technical operations opportunities.
+          </h2>
+
           <p>
-            Explore my projects, connect with me professionally, or reach out to discuss
-            internships and entry-level opportunities across cybersecurity,
+            Explore my projects, connect with me professionally,
+            or reach out to discuss internships, permanent entry-level
+            roles, and 2027 graduate programs across cybersecurity,
             systems, networking, and related technical roles.
           </p>
         </div>
 
         <div class="contact-actions">
-          <a
-            class="button button-primary"
+          <a class="button button-primary"
             href="https://www.linkedin.com/in/ktakyi"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+            target="_blank" rel="noopener noreferrer">
             LinkedIn
           </a>
 
-          <a
-            class="button button-secondary"
+          <a class="button button-secondary"
             href="https://github.com/ktakyi"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+            target="_blank" rel="noopener noreferrer">
             GitHub
           </a>
 
-          <a
-            class="button button-ghost"
-            href="Kwaku_Takyi_Resume.pdf"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+          <a class="button button-ghost"
+            href="Kwaku_Takyi_Resume_S.pdf"
+            target="_blank" rel="noopener noreferrer">
             Download résumé
           </a>
 
@@ -732,13 +945,15 @@
         </div>
       </div>
     </section>
+
   </main>
 
+  <!-- FOOTER -->
   <footer class="site-footer">
     <div class="container footer-layout">
       <p>
-        © <span id="current-year"></span> Kwaku Takyi. Built with HTML, CSS,
-        JavaScript, and GitHub Pages.
+        © <span id="current-year"></span> Kwaku Takyi.
+        Built with HTML, CSS, JavaScript, and GitHub Pages.
       </p>
 
       <a href="#home">Back to top ↑</a>
